@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khidmat Centre Sathra - Business Banking & Digital Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1A365D;
+            --accent: #00B4D8;
+            --gradient: linear-gradient(135deg, #0077B6 0%, #00B4D8 50%, #90E0EF 100%);
+            --bg-light: #F8FAFC;
+            --text-dark: #1E293B;
+            --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--gradient);
+            color: white;
+            padding: 3rem 1rem 4rem;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            margin-bottom: 1.5rem;
+        }
+
+        .badge-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .main-container {
+            max-width: 1000px;
+            margin: -2rem auto 3rem;
+            padding: 0 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--card-shadow);
+        }
+
+        .cta-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 1rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-call {
+            background: #25D366;
+            color: white;
+        }
+
+        .btn-dir {
+            background: #0077B6;
+            color: white;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .info-icon {
+            background: #E0F2FE;
+            color: #0284C7;
+            width: 45px;
+            height: 45px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .service-card {
+            background: #F0F9FF;
+            border: 1px solid #BAE6FD;
+            padding: 1.5rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .service-card i {
+            font-size: 2rem;
+            color: #0284C7;
+            margin-bottom: 0.8rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #0F172A;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Khidmat Centre</h1>
+            <p class="subtitle">Business Banking & Government Digital Services</p>
+            <div class="badge-container">
+                <span class="badge"><i class="fa-solid fa-star"></i> 3.5 Rating</span>
+                <span class="badge"><i class="fa-regular fa-clock"></i> Opens 9:30 AM (Sun)</span>
+                <span class="badge"><i class="fa-solid fa-location-dot"></i> Sathra, J&K</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <div class="cta-buttons">
+            <a href="tel:07051014398" class="btn btn-call">
+                <i class="fa-solid fa-phone"></i> Call Now
+            </a>
+            <a href="https://maps.google.com/?q=Khidmat+Centre+Sathra+Jammu+and+Kashmir+185102" target="_blank" class="btn btn-dir">
+                <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+            </a>
+        </div>
+
+        <div class="card">
+            <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Quick Overview</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-map-pin"></i></div>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Near JK Bank, Sathra, Jammu and Kashmir 185102</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>070510 14398</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <div>
+                        <h4>Landmark</h4>
+                        <p>Located right near JK Bank, Sathra</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 style="margin-bottom: 1rem; color: var(--primary);">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fa-solid fa-piggy-bank"></i>
+                    <h3>Business Banking</h3>
+                    <p>Account deposits, withdrawals, and financial assistance.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <h3>Government Schemes</h3>
+                    <p>Easy registration for state & national welfare schemes.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-print"></i>
+                    <h3>Digital Certificates</h3>
+                    <p>Online application for domicile, revenue, and local certificates.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© Khidmat Centre Sathra. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth action logs or dynamic time status can be added here
+        console.log("Khidmat Centre Website Loaded Successfully.");
+    </script>
+</body>
+</html>
